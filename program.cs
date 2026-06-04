@@ -12,6 +12,9 @@ class Program
         pedidos.Push("Agua");
         pedidos.Push("Cafe");
         pedidos.Push("Sandwich");
+        pedidos.Push("Te");
+        pedidos.Push("Pan");
+        pedidos.Push("Jugo de naranja");
 
         string actual = pedidos.Peek();
         Console.WriteLine($"Tope actual: {actual}");
