@@ -1,0 +1,15 @@
+/workspaces/Stack/bin/Debug/net10.0/stacks
+/workspaces/Stack/bin/Debug/net10.0/stacks.deps.json
+/workspaces/Stack/bin/Debug/net10.0/stacks.runtimeconfig.json
+/workspaces/Stack/bin/Debug/net10.0/stacks.dll
+/workspaces/Stack/bin/Debug/net10.0/stacks.pdb
+/workspaces/Stack/obj/Debug/net10.0/stacks.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/Stack/obj/Debug/net10.0/stacks.AssemblyInfoInputs.cache
+/workspaces/Stack/obj/Debug/net10.0/stacks.AssemblyInfo.cs
+/workspaces/Stack/obj/Debug/net10.0/stacks.csproj.CoreCompileInputs.cache
+/workspaces/Stack/obj/Debug/net10.0/stacks.sourcelink.json
+/workspaces/Stack/obj/Debug/net10.0/stacks.dll
+/workspaces/Stack/obj/Debug/net10.0/refint/stacks.dll
+/workspaces/Stack/obj/Debug/net10.0/stacks.pdb
+/workspaces/Stack/obj/Debug/net10.0/stacks.genruntimeconfig.cache
+/workspaces/Stack/obj/Debug/net10.0/ref/stacks.dll
